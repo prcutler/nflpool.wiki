@@ -2,8 +2,8 @@
 
 ##0.1 - Database Creation
 
-* All database import operations working including team information,
-player information, player statsitics, and NFLPool player picks.
+* All database creation operations working including team information,
+player information, player statistics, and NFLPool player picks imported from a CSV file.
 
 ##0.2 - Import data from MySportsFeeds into database
 
