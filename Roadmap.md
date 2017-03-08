@@ -7,11 +7,10 @@ player information, player statsitics, and NFLPool player picks.
 
 ##0.2 - Import data from MySportsFeeds into database
 
-* 2016 Season scoring complete.  nflpool can import the NFLPool player picks,
-import the data from MySportsFeeds.
+* nflpool can import the NFLPool player picks and import all of the 2016 data from MySportsFeeds.  All data can be inserted into the database and correct tables.
 
 ##0.3 - Calculate scoring
-* Calculate and sort each player's score to produce the winner for the 2016 season
+* Calculate and sort each player's score to produce the winner for the 2016 season.
 
 ##0.4 - Weekly Results
 
